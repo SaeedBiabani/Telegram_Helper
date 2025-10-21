@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-
 import os
 import random
 import time
@@ -2252,4 +2249,5 @@ if __name__ == "__main__":
     except KeyboardInterrupt:
         print(Fore.YELLOW + "\n👋 Program interrupted by user.")
     except Exception as e:
+
         print(Fore.RED + f"\n❌ Unexpected error: {e}")
